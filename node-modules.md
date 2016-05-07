@@ -24,6 +24,6 @@
   }).then(function(){
    console.log(Student);
  });
-
+```
 
 [warehouse](https://www.npmjs.com/package/warehouse)
